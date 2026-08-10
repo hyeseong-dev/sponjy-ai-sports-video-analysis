@@ -1,0 +1,6 @@
+:root { --navy:#16385f; --blue:#2e74b5; --pale:#eef5fb; }
+.stApp { background: #fbfcfe; }
+h1, h2, h3 { color: var(--navy); }
+[data-testid="stSidebar"] { border-right: 1px solid #dfe7ef; }
+[data-testid="stMetric"] { background:white; border:1px solid #dfe7ef; border-radius:12px; padding:14px; }
+.stButton > button[kind="primary"] { background:var(--blue); border-color:var(--blue); }

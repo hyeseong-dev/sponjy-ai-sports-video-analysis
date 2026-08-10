@@ -1,0 +1,17 @@
+services:
+  sponjy-all-in-one:
+    build:
+      context: ../..
+      dockerfile: projects/00_all_in_one/Dockerfile
+    ports:
+      - "${HOST_PORT:-8505}:8501"
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-5-mini}
+    volumes:
+      - ./output:/app/projects/00_all_in_one/output
+      - pose-model-cache:/app/projects/00_all_in_one/models
+    restart: unless-stopped
+
+volumes:
+  pose-model-cache:
